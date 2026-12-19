@@ -21,19 +21,19 @@ Sign up at https://price-point-plus.dlove.workers.dev/signup and copy your `ppp_
   "mcpServers": {
     "price-point-plus": {
       "type": "http",
-      "url": "https://price-point-plus.dlove.workers.dev/mcp",
+      "url": "pricepointplus.com/mcp",
       "headers": { "Authorization": "Bearer ppp_YOUR_KEY" }
     }
   }
 }
 ```
 
-- MCP endpoint: `https://price-point-plus.dlove.workers.dev/mcp` (Streamable HTTP)
-- A2A agent card: `https://price-point-plus.dlove.workers.dev/.well-known/agent-card.json`
+- MCP endpoint: `https://pricepointplus.com/mcp` (Streamable HTTP)
+- A2A agent card: `https://pricepointplus.com/.well-known/agent-card.json`
 - Official MCP Registry: `io.github.dlove-png/price-point-plus`
 
 ## Notes
 
 - US only for now.
 - Results are estimates. Shops stay responsible for their own prices and taxes; this is not tax advice.
-- [Terms of service](https://price-point-plus.dlove.workers.dev/terms) · [Privacy policy](https://price-point-plus.dlove.workers.dev/privacy)
+- [Terms of service](https://pricepointplus.com/terms) · [Privacy policy](https://pricepointplus.com/privacy)

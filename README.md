@@ -12,7 +12,7 @@ You pay only for answers: errors and "no data" results are free. Billed monthly 
 
 ## Get a key
 
-Sign up at https://price-point-plus.dlove.workers.dev/signup and copy your `ppp_` API key (shown once).
+Sign up at https://pricepointplus.com/signup and copy your `ppp_` API key (shown once).
 
 ## Connect
 
@@ -21,7 +21,7 @@ Sign up at https://price-point-plus.dlove.workers.dev/signup and copy your `ppp_
   "mcpServers": {
     "price-point-plus": {
       "type": "http",
-      "url": "pricepointplus.com/mcp",
+      "url": "https://pricepointplus.com/mcp",/mcp",
       "headers": { "Authorization": "Bearer ppp_YOUR_KEY" }
     }
   }
